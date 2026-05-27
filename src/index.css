@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Charge le thème DaisyUI cupcake, tu peux changer */
+@plugin "daisyui" {
+  themes: lemonade --default, dark --prefersdark;
+}
